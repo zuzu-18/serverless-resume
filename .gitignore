@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__
+.terraform
+*.tfstate*
+*.tfvars
+.build
+.firebase
+*.log
