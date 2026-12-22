@@ -1,12 +1,11 @@
 @font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 *{box-sizing:border-box;margin:0}
-body{font:17px/1.6 Archivo,system-ui,sans-serif;color:#0d1a45;max-width:820px;margin:auto;padding:64px 24px 80px}
-h1{font-size:clamp(44px,9vw,76px);font-weight:800;font-stretch:125%;letter-spacing:-.02em;line-height:1}
-.role{font-size:22px;font-weight:700;color:#2446e8;margin:10px 0}
-.links{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:8px}a{color:#2446e8;text-underline-offset:3px}
-section{margin-top:48px}h2{font-size:26px;font-weight:800;font-stretch:120%;border-bottom:3px solid #ff6a1a;padding-bottom:6px;margin-bottom:18px}
-h3{font-size:19px;margin-top:18px}.when,footer{color:#47527c}ul{padding-left:20px;margin-top:8px}li{margin:6px 0}
-dl{display:grid;grid-template-columns:130px 1fr;gap:8px 16px}dt{font-weight:700}dd{margin:0}footer{margin-top:56px}
-a:focus-visible{outline:3px solid #ff6a1a;outline-offset:3px}
-@media(max-width:520px){dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:12px}}
-@media print{body{font-size:12px;padding:0;max-width:none}section{margin-top:18px}h1{font-size:34px}footer{display:none}}
+body{font:16px/1.55 Archivo,system-ui,sans-serif;color:#23272e;background:#fff;max-width:860px;margin:auto;padding:56px 24px 72px}
+h1{font-size:34px;font-weight:650;line-height:1.15}.role{font-size:19px;color:#565d68;margin-bottom:12px}
+.links{display:flex;flex-wrap:wrap;gap:0 22px}.links a{padding:5px 0}a{color:inherit;text-decoration-color:#9aa1ab;text-underline-offset:3px}a:hover{text-decoration-color:currentColor}
+h2{font-size:19px;font-weight:650;margin:38px 0 4px}h3{font-size:16px;font-weight:650}
+.row{display:grid;grid-template-columns:180px minmax(0,1fr);gap:0 24px;padding:6px 0}.when,.where,footer{color:#565d68}.when a{display:inline-block;padding:3px 0;margin:-3px 0;overflow-wrap:anywhere}
+ul{padding-left:18px;margin-top:6px}li{margin:5px 0}footer{margin-top:44px}
+a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:600px){body{padding-top:36px}.row{grid-template-columns:minmax(0,1fr);padding:8px 0}}
+@media print{body{font-size:11px;padding:0;max-width:none}h1{font-size:24px}h2{margin-top:16px}.row{grid-template-columns:130px 1fr;padding:3px 0;break-inside:avoid}footer{display:none}}
