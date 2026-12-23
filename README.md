@@ -24,7 +24,7 @@ The counter stores one number. It does not store addresses, cookies or anything 
 
 ## Deploy
 
-You need a Google Cloud project with billing turned on, `gcloud` and Terraform.
+You need a Google Cloud project with billing turned on. Cloud Shell already has `gcloud` and Terraform. Elsewhere, install both.
 
 ```bash
 gcloud auth application-default login
