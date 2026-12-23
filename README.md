@@ -1,11 +1,15 @@
 # Serverless resume
 
-My resume as a website, with a visitor counter and automatic deploys. Nothing runs when nobody visits.
+My resume as a website. The live page is static HTML on Vercel, which publishes every push to `main`.
+
+This repository also holds a second way to run it, on Google Cloud, with a visitor counter and a deploy that needs no stored key. **That version is tested but not deployed**, and the live page does not use it.
+
+## The Google Cloud version
 
 ```
  visitor --> Firebase Hosting (CDN) --> site/
-                    |
-                    +-- /api/visits --> Cloud Run function --> Firestore
+
+ /api/visits --> Cloud Run function --> Firestore
 
  git push --> GitHub Actions: tests --> publish the site, without a stored key
 ```
@@ -20,9 +24,9 @@ My resume as a website, with a visitor counter and automatic deploys. Nothing ru
 
 The counter stores one number. It does not store addresses, cookies or anything else about visitors.
 
-**Status:** the counter is tested against a Firestore emulator, including 60 visits at the same moment, and the Terraform is validated on every push. It has not been deployed to a Google Cloud project yet.
+**Status:** the counter is tested against a Firestore emulator, including 60 visits at the same moment, and the Terraform is validated on every push. The page no longer calls the counter.
 
-## Deploy
+### Deploy it
 
 You need a Google Cloud project with billing turned on. Cloud Shell already has `gcloud` and Terraform. Elsewhere, install both.
 
@@ -37,7 +41,7 @@ Terraform prints three values. Add them in GitHub under Settings, Secrets and va
 
 After changing the function in `api/`, run `terraform apply` again.
 
-## Test locally
+### Test the counter locally
 
 ```bash
 pip install -r api/requirements.txt pytest
