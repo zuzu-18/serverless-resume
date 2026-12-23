@@ -7,7 +7,7 @@ This repository also holds a second way to run it, on Google Cloud, with a visit
 ## The Google Cloud version
 
 ```
- visitor --> Firebase Hosting (CDN) --> site/
+ visitor --> Firebase Hosting (CDN) --> public/
 
  /api/visits --> Cloud Run function --> Firestore
 

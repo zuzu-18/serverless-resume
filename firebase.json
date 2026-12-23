@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "public": "site",
+    "public": "public",
     "rewrites": [{"source": "/api/visits", "run": {"serviceId": "visits", "region": "us-central1"}}],
     "headers": [
       {"source": "**", "headers": [

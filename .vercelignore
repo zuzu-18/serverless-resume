@@ -1,4 +1,4 @@
-# The live page is only site/. The Google Cloud version stays out of the Vercel build.
+# The live page is only public/. The Google Cloud version stays out of the Vercel build.
 /api
 /terraform
 /.github
